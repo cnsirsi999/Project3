@@ -20,3 +20,4 @@ raashi
 shiva
 QK
 dk
+fr
